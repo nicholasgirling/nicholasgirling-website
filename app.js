@@ -42,8 +42,10 @@
     '        <a href="' + b + 'index.html">Home</a>',
     '        <a href="' + b + 'index.html#commissions">Commissions</a>',
     '        <a href="' + b + 'about.html">About</a>',
+    '        <a href="' + b + 'faq.html">FAQ</a>',
     '        <a href="' + b + 'index.html#contact">Contact</a>',
     '        <a href="' + b + 'privacy.html">Privacy Policy</a>',
+    '        <a href="' + b + 'terms.html">Terms of Use</a>',
     '      </nav>',
     '    </div>',
 
